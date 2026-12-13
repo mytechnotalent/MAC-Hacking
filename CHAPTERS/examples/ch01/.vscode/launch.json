@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug hello (CodeLLDB)",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/hello",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "build hello (debug)"
+        }
+    ]
+}
